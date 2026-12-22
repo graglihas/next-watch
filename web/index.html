@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#111019">
+  <title>Next Watch</title>
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="/app.css">
+  <script defer src="/app.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <div class="shell">
+    <aside class="sidebar">
+      <a class="brand" href="#discover">
+        <span class="brand-icon" aria-hidden="true"></span>
+        <span>Next<span class="brand-accent"> Watch</span></span>
+      </a>
+      <nav class="navigation" aria-label="Main navigation">
+        <a href="#discover" data-page="discover"><span aria-hidden="true" class="icon icon-discover">◈</span>Discover</a>
+        <a href="#theatres" data-page="theatres"><span aria-hidden="true" class="icon icon-film">▣</span>In theatres</a>
+        <a href="#history" data-page="history"><span aria-hidden="true" class="icon icon-history">◷</span>History</a>
+      </nav>
+      <div class="sidebar-end">
+        <nav class="navigation" aria-label="Application">
+          <a href="#settings" data-page="settings"><span aria-hidden="true" class="icon icon-settings">⚙</span>Settings</a>
+          <button type="button" data-action="quit"><span aria-hidden="true" class="icon">↪</span>Close app</button>
+        </nav>
+      </div>
+    </aside>
+    <div class="workspace">
+      <header class="topbar">
+        <div id="page-title" class="breadcrumb">Discover</div>
+        <div id="session-label" class="session-label"><span></span>Local workspace</div>
+      </header>
+      <main id="main" tabindex="-1">
+        <div id="message" aria-live="polite"></div>
+        <div id="view"><div class="panel"><h1>Opening Next Watch…</h1></div></div>
+      </main>
+    </div>
+  </div>
+  <aside class="media-preview" id="media-preview" aria-label="Trakt preview" aria-live="polite" hidden></aside>
+</body>
+</html>

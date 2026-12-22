@@ -1,0 +1,16 @@
+{
+  "trakt_client_id": "PASTE_TRAKT_CLIENT_ID",
+  "trakt_client_secret": "",
+  "ai_url": "https://api.openai.com/v1/chat/completions",
+  "ai_api_key": "PASTE_AI_API_KEY",
+  "ai_model": "gpt-4o-mini",
+  "tmdb_api_key": "",
+  "region": "US",
+  "location": "",
+  "ott_subscriptions": [],
+  "recent_days": 180,
+  "theatre_window_days": 60,
+  "max_history_items": 200,
+  "max_candidates": 30,
+  "question_limit": 4
+}

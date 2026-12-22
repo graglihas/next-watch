@@ -1,0 +1,24 @@
+# Personal configuration, credentials and viewing data
+config.json
+tokens.json
+recommendation_history.json
+.env
+.env.*
+*.pem
+*.key
+*.pfx
+*.p12
+*.log
+
+# Local tooling and build outputs
+.idea/
+.vscode/
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+build/
+dist/
+*.spec
+*.exe
